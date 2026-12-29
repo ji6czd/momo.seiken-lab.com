@@ -1,6 +1,6 @@
 +++
 date = '2026-07-08T17:16:17+09:00'
-draft = true
+draft = false
 title = 'MOMO開発ストーリー'
 +++
 
